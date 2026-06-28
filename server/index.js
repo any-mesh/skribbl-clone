@@ -13,7 +13,7 @@ const { playerSchema } = require("./models/Player");
 app.use(express.json());
 
 //Connect to MongoDB
-const DB = 'mongodb+srv://animesh:UPrising%40000@cluster0.yogv0ql.mongodb.net/?appName=Cluster0'
+const DB = ''
 
 
 mongoose.connect(DB).then(() => {
